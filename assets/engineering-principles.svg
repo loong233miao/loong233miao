@@ -1,33 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 180" width="1120" height="180" role="img" aria-label="Engineering Principles">
-  <rect width="1120" height="180" rx="16" fill="#0d1117" stroke="#30363d"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 198" width="1120" height="198" role="img" aria-label="AI-Assisted Engineering Workflow">
+  <defs>
+    <marker id="arr-w" markerWidth="7" markerHeight="7" refX="5.5" refY="3.5" orient="auto">
+      <path d="M0,0.8 L6.2,3.5 L0,6.2 Z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect width="1120" height="198" rx="16" fill="#0d1117" stroke="#30363d"/>
+
+  <!-- Subtle header caption -->
+  <text x="26" y="29" font-family='ui-monospace, SFMono-Regular, "Cascadia Code", "JetBrains Mono", Menlo, Consolas, monospace' font-size="11" font-weight="600" fill="#64748b" letter-spacing="1.2">WORKFLOW · SPEC → AI STEP → REVIEW → FULL TEST</text>
+
   <!-- Card 1 -->
-  <g transform="translate(26, 24)">
-    <rect width="340" height="132" rx="12" fill="#161b22" stroke="#30363d"/>
-    <rect x="20" y="20" width="38" height="24" rx="6" fill="#0ea5e9" fill-opacity="0.18"/>
-    <text x="39" y="37" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "Cascadia Code", "JetBrains Mono", Menlo, Consolas, monospace' font-size="12" font-weight="700" fill="#7dd3fc">01</text>
-    <text x="70" y="38" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="17" font-weight="700" fill="#f0f6fc">先建模，再写页面</text>
-    <text x="20" y="72" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="13.5" fill="#9ca3af">先拆清用户流程、数据对象与边界条件，</text>
-    <text x="20" y="94" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="13.5" fill="#9ca3af">再落前后端接口、存储隔离与可复用脚手架。</text>
-    <line x1="20" y1="112" x2="108" y2="112" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+  <g transform="translate(24, 44)">
+    <rect width="248" height="132" rx="12" fill="#161b22" stroke="#30363d"/>
+    <rect x="16" y="18" width="32" height="22" rx="6" fill="#0ea5e9" fill-opacity="0.18"/>
+    <text x="32" y="33.5" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "Cascadia Code", "JetBrains Mono", Menlo, Consolas, monospace' font-size="11.5" font-weight="700" fill="#7dd3fc">01</text>
+    <text x="58" y="35" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="15.5" font-weight="700" fill="#f0f6fc">确认需求与边界</text>
+    <text x="16" y="70" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.5" fill="#9ca3af">明确目标、流程与验收标准，</text>
+    <text x="16" y="92" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.5" fill="#9ca3af">把模糊想法拆成清晰小任务。</text>
+    <line x1="16" y1="114" x2="86" y2="114" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
   </g>
+  <line x1="276" y1="110" x2="294" y2="110" stroke="#64748b" stroke-width="1.6" marker-end="url(#arr-w)"/>
+
   <!-- Card 2 -->
-  <g transform="translate(390, 24)">
-    <rect width="340" height="132" rx="12" fill="#161b22" stroke="#30363d"/>
-    <rect x="20" y="20" width="38" height="24" rx="6" fill="#818cf8" fill-opacity="0.18"/>
-    <text x="39" y="37" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "Cascadia Code", "JetBrains Mono", Menlo, Consolas, monospace' font-size="12" font-weight="700" fill="#c7d2fe">02</text>
-    <text x="70" y="38" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="17" font-weight="700" fill="#f0f6fc">确定性护栏 + 证据溯源</text>
-    <text x="20" y="72" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="13.5" fill="#9ca3af">规则引擎算清数字，AI 只做受控研判；</text>
-    <text x="20" y="94" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="13.5" fill="#9ca3af">关键结论可回溯原文页码，缺证据绝不硬猜。</text>
-    <line x1="20" y1="112" x2="108" y2="112" stroke="#818cf8" stroke-width="2" stroke-linecap="round"/>
+  <g transform="translate(299, 44)">
+    <rect width="248" height="132" rx="12" fill="#161b22" stroke="#30363d"/>
+    <rect x="16" y="18" width="32" height="22" rx="6" fill="#818cf8" fill-opacity="0.18"/>
+    <text x="32" y="33.5" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "Cascadia Code", "JetBrains Mono", Menlo, Consolas, monospace' font-size="11.5" font-weight="700" fill="#c7d2fe">02</text>
+    <text x="58" y="35" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="15.5" font-weight="700" fill="#f0f6fc">AI 小步开发 + Git</text>
+    <text x="16" y="70" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.5" fill="#9ca3af">借助 AI 工具分步实现功能，</text>
+    <text x="16" y="92" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.5" fill="#9ca3af">每小步测试通过后 Git 留痕。</text>
+    <line x1="16" y1="114" x2="86" y2="114" stroke="#818cf8" stroke-width="2" stroke-linecap="round"/>
   </g>
+  <line x1="551" y1="110" x2="569" y2="110" stroke="#64748b" stroke-width="1.6" marker-end="url(#arr-w)"/>
+
   <!-- Card 3 -->
-  <g transform="translate(754, 24)">
-    <rect width="340" height="132" rx="12" fill="#161b22" stroke="#30363d"/>
-    <rect x="20" y="20" width="38" height="24" rx="6" fill="#34d399" fill-opacity="0.18"/>
-    <text x="39" y="37" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "Cascadia Code", "JetBrains Mono", Menlo, Consolas, monospace' font-size="12" font-weight="700" fill="#6ee7b7">03</text>
-    <text x="70" y="38" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="17" font-weight="700" fill="#f0f6fc">测试先行，如实记录边界</text>
-    <text x="20" y="72" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="13.5" fill="#9ca3af">搭配 unittest / node --test / 浏览器验收，</text>
-    <text x="20" y="94" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="13.5" fill="#9ca3af">用 Git 留痕演进过程，明确区分已测与待验。</text>
-    <line x1="20" y1="112" x2="108" y2="112" stroke="#34d399" stroke-width="2" stroke-linecap="round"/>
+  <g transform="translate(574, 44)">
+    <rect width="248" height="132" rx="12" fill="#161b22" stroke="#30363d"/>
+    <rect x="16" y="18" width="32" height="22" rx="6" fill="#f59e0b" fill-opacity="0.18"/>
+    <text x="32" y="33.5" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "Cascadia Code", "JetBrains Mono", Menlo, Consolas, monospace' font-size="11.5" font-weight="700" fill="#fcd34d">03</text>
+    <text x="58" y="35" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="15.5" font-weight="700" fill="#f0f6fc">并行全局审查</text>
+    <text x="16" y="70" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.5" fill="#9ca3af">AI 推进编码时同步审视全局，</text>
+    <text x="16" y="92" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.5" fill="#9ca3af">排查坏味道、隐患与冗余设计。</text>
+    <line x1="16" y1="114" x2="86" y2="114" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <line x1="826" y1="110" x2="844" y2="110" stroke="#64748b" stroke-width="1.6" marker-end="url(#arr-w)"/>
+
+  <!-- Card 4 -->
+  <g transform="translate(849, 44)">
+    <rect width="247" height="132" rx="12" fill="#161b22" stroke="#30363d"/>
+    <rect x="16" y="18" width="32" height="22" rx="6" fill="#34d399" fill-opacity="0.18"/>
+    <text x="32" y="33.5" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "Cascadia Code", "JetBrains Mono", Menlo, Consolas, monospace' font-size="11.5" font-weight="700" fill="#6ee7b7">04</text>
+    <text x="58" y="35" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="15.5" font-weight="700" fill="#f0f6fc">收尾全量验收</text>
+    <text x="16" y="70" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.5" fill="#9ca3af">完成后跑单元与端到端大测试，</text>
+    <text x="16" y="92" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.5" fill="#9ca3af">如实记录已测范围与待验边界。</text>
+    <line x1="16" y1="114" x2="86" y2="114" stroke="#34d399" stroke-width="2" stroke-linecap="round"/>
   </g>
 </svg>
