@@ -43,7 +43,7 @@
 | 项目 | 定位与解决的问题 | 核心技术栈 | 工程亮点 / 进展 |
 | --- | --- | --- | --- |
 | [**火眼 HUOYAN**](https://github.com/loong233miao/huoyan) | A 股财报确定性核查与深度研究工作台：算清利润/现金/产销存并钉回 PDF 原页，支持 AgentArts 观点验真 | `Python` `FastAPI` `SQLite` `Decimal` `pypdfium2` `RapidOCR` `AgentArts` `Docker` | 最新 `codex/research-preview` 分支 59 个后端模块 · 90 个测试文件（491+ Python 用例）· 4 份真实年报残差 `0.00` 元 · 华为 ICT 大赛创新赛参赛项目 |
-| [**AI直谈**](https://github.com/loong233miao/aizhitan) | 微信小程序 × CloudBase 全栈平台：串起定制需求、双向匹配、富媒体沟通、试做交付与运营风控 | `微信小程序` `JavaScript` `Node.js 24` `CloudBase` `腾讯云语音转写` `node --test` | 三套环境隔离（试点 / 双机 / 多人内测 0.4.2）· 22 页静态检查 0 错 · 142 项自动化测试通过 · 金种子杯参赛项目 |
+| [**AI直谈**](https://github.com/loong233miao/aizhitan) | 面向企业与个人 AI 定制需求的对接渠道工具：双身份匹配、即时沟通、交换微信/试做交付与运营风控 | `微信小程序` `JavaScript` `Node.js 24` `CloudBase` `腾讯云语音转写` `node --test` | 三套环境隔离（试点 / 双机 / 多人内测 0.4.2）· 22 页静态检查 0 错 · 142 项自动化测试通过 · 金种子杯参赛项目 |
 | [**Zhihu-Spider**](https://github.com/loong233miao/Zhihu-Spider) | Agent 友好型知乎内容批量采集与离线检索归档工具（CLI + 离线阅读器） | `Python 3.10+` `PowerShell 7` `Edge 自动化` `JSONL` `HTML / Markdown` | 支持 `doctor` / `--dry-run` 安全预览 · 遇验证人工接管 · 5 种离线导出 · 17/17 单元测试通过 |
 
 ### 竞赛在研 / 待开源整理项目
