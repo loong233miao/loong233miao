@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 300" width="1120" height="300" role="img" aria-label="Li ShangLong GitHub Profile Banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1019"/>
+      <stop offset="52%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#141e30"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="84%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="16%" cy="88%" r="42%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94a3b8" fill-opacity="0.14"/>
+    </pattern>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1120" height="300" rx="20" fill="url(#bg)"/>
+  <rect width="1120" height="300" rx="20" fill="url(#grid)"/>
+  <rect width="1120" height="300" rx="20" fill="url(#glow1)"/>
+  <rect width="1120" height="300" rx="20" fill="url(#glow2)"/>
+  <rect x="0.5" y="0.5" width="1119" height="299" rx="19.5" fill="none" stroke="#334155" stroke-opacity="0.7"/>
+  <rect x="0" y="0" width="1120" height="3.5" rx="2" fill="url(#accent)"/>
+
+  <!-- Top Terminal Prompt -->
+  <g transform="translate(56, 48)">
+    <rect x="0" y="-18" width="248" height="28" rx="14" fill="#1e293b" stroke="#334155"/>
+    <circle cx="16" cy="-4" r="4" fill="#34d399"/>
+    <text x="29" y="1" font-family='ui-monospace, SFMono-Regular, "Cascadia Code", "JetBrains Mono", Menlo, Consolas, monospace' font-size="12.5" fill="#cbd5e1">~/loong233miao</text>
+    <text x="150" y="1" font-family='ui-monospace, SFMono-Regular, "Cascadia Code", "JetBrains Mono", Menlo, Consolas, monospace' font-size="12" fill="#64748b">· main</text>
+    <rect x="200" y="-10" width="34" height="12" rx="4" fill="#0ea5e9" fill-opacity="0.2"/>
+    <text x="207" y="-0.5" font-family='ui-monospace, SFMono-Regular, "Cascadia Code", "JetBrains Mono", Menlo, Consolas, monospace' font-size="9.5" fill="#7dd3fc">open</text>
+  </g>
+
+  <!-- Main Title -->
+  <text x="56" y="126" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="46" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">李尚龙 <tspan font-size="28" font-weight="500" fill="#94a3b8" dx="8">Li ShangLong</tspan></text>
+  <text x="56" y="168" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="19.5" fill="#cbd5e1">华东交通大学 · 物联网工程（2025–2029） · 校队 ACM 成员</text>
+  <text x="56" y="200" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="15.5" fill="#94a3b8">热爱把模糊想法拆成可运行、可核对、可持续迭代的开源软件与 AI 应用工程。</text>
+
+  <!-- Pills -->
+  <g transform="translate(56, 232)" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.5" font-weight="600">
+    <rect x="0" y="0" width="128" height="32" rx="8" fill="#0ea5e9" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <text x="64" y="21" text-anchor="middle" fill="#7dd3fc">全栈开发</text>
+
+    <rect x="142" y="0" width="144" height="32" rx="8" fill="#818cf8" fill-opacity="0.16" stroke="#818cf8" stroke-opacity="0.45"/>
+    <text x="214" y="21" text-anchor="middle" fill="#c7d2fe">AI 应用工程化</text>
+
+    <rect x="300" y="0" width="140" height="32" rx="8" fill="#34d399" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.45"/>
+    <text x="370" y="21" text-anchor="middle" fill="#6ee7b7">GitHub 实践者</text>
+
+    <rect x="454" y="0" width="148" height="32" rx="8" fill="#1e293b" stroke="#475569"/>
+    <text x="528" y="21" text-anchor="middle" fill="#e2e8f0">南昌 · 可远程办公</text>
+  </g>
+
+  <!-- Right Side Code Card -->
+  <g transform="translate(730, 56)">
+    <rect x="0" y="0" width="336" height="196" rx="14" fill="#0f172a" fill-opacity="0.88" stroke="#334155"/>
+    <rect x="0" y="0" width="336" height="34" rx="14" fill="#1e293b"/>
+    <rect x="0" y="20" width="336" height="14" fill="#1e293b"/>
+    <circle cx="18" cy="17" r="5" fill="#f87171"/>
+    <circle cx="36" cy="17" r="5" fill="#fbbf24"/>
+    <circle cx="54" cy="17" r="5" fill="#34d399"/>
+    <text x="72" y="21" font-family='ui-monospace, SFMono-Regular, "Cascadia Code", "JetBrains Mono", Menlo, Consolas, monospace' font-size="11.5" fill="#94a3b8">profile.json</text>
+
+    <g font-family='ui-monospace, SFMono-Regular, "Cascadia Code", "JetBrains Mono", Menlo, Consolas, monospace' font-size="12.5" transform="translate(20, 62)">
+      <text y="0" fill="#7dd3fc">"role"<tspan fill="#94a3b8">: </tspan><tspan fill="#a7f3d0">"Full-Stack / AI App"</tspan><tspan fill="#94a3b8">,</tspan></text>
+      <text y="26" fill="#7dd3fc">"focus"<tspan fill="#94a3b8">: [</tspan><tspan fill="#fde68a">"Python"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#fde68a">"LLM"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#fde68a">"3D"</tspan><tspan fill="#94a3b8">],</tspan></text>
+      <text y="52" fill="#7dd3fc">"workflow"<tspan fill="#94a3b8">: </tspan><tspan fill="#a7f3d0">"Spec → Build → Test"</tspan><tspan fill="#94a3b8">,</tspan></text>
+      <text y="78" fill="#7dd3fc">"guardrail"<tspan fill="#94a3b8">: </tspan><tspan fill="#c4b5fd">true</tspan><tspan fill="#94a3b8">,</tspan></text>
+      <text y="104" fill="#7dd3fc">"status"<tspan fill="#94a3b8">: </tspan><tspan fill="#6ee7b7">"Shipping &amp; Iterating"</tspan></text>
+    </g>
+  </g>
+</svg>
